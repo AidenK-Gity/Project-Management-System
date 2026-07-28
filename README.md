@@ -4,6 +4,60 @@ A cross-platform app for managing projects as **widgets** on a home board. Tap a
 
 On desktop the window can also be pinned into a narrow, always-on-top **dock mode** — a sticky note on the side of your screen — for quick capture and a glance at what's due, without opening the full app.
 
+## How to open this project (super simple version)
+
+This is written like you've never coded before. Follow it exactly, one line at a time, and you'll have the app open on your screen.
+
+**First, some words explained:**
+- A **terminal** is a black or white box on your computer where you type commands instead of clicking buttons. On Windows it's called "Command Prompt" or "PowerShell." On a Mac it's called "Terminal."
+- **Installing** something just means downloading a program and setting it up so your computer knows how to use it.
+- A **command** is a line of text you type into the terminal and press Enter to run.
+
+**Step 1: Get the toolbox.**
+This project needs two programs installed on your computer before it will work: **Node.js** and **Rust**.
+1. Go to [nodejs.org](https://nodejs.org/) and click the big download button. Open the file and click "Next" through the installer.
+2. Go to [rust-lang.org/tools/install](https://www.rust-lang.org/tools/install) and follow the instructions there for your computer.
+
+You only have to do this once, ever, on this computer.
+
+**Step 2: Get the project's code.**
+If you don't already have the code on your computer, download it from GitHub (the green "Code" button, then "Download ZIP"), and unzip it somewhere you'll remember, like your Desktop.
+
+**Step 3: Open a terminal in the project folder.**
+- **Windows:** open the unzipped folder, click in the address bar at the top, type `cmd`, and press Enter.
+- **Mac:** right-click the unzipped folder and look for "New Terminal at Folder" (or open Terminal and type `cd ` followed by dragging the folder into the window, then press Enter).
+
+**Step 4: Turn on pnpm.**
+Type this and press Enter:
+```
+corepack enable
+```
+(This just switches on a tool the project needs. You'll only ever need to do this once.)
+
+**Step 5: Install the project's pieces.**
+Type this and press Enter:
+```
+pnpm install
+```
+This downloads everything the app needs to run. It might take a minute or two — that's normal. Lots of text will scroll by; just wait until it stops and gives you a new line to type on.
+
+**Step 6: Open the app!**
+Type this and press Enter:
+```
+pnpm dev
+```
+Wait for it to say something like `Local: http://localhost:1420/`. Now open your web browser (Chrome, Edge, whichever you like) and go to that address:
+```
+http://localhost:1420
+```
+The app should appear! You can click "+ New project" to make your first project.
+
+**To stop the app** when you're done, click back in the terminal window and press `Ctrl` and `C` at the same time.
+
+**Next time**, you only need Steps 3 and 6 — everything else stays installed.
+
+> Want the *real* version that opens as its own app window instead of in a browser tab (and remembers your dock-mode sticky-note position)? That needs a couple of extra one-time setup steps for Rust's build tools — see [Getting started](#getting-started) below, then run `pnpm tauri dev` instead of `pnpm dev`.
+
 ## Features
 
 - **Widget board** — create, rename, reorder, and delete projects; each shows its status and due date
